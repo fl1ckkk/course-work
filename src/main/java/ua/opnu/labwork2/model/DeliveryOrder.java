@@ -40,7 +40,7 @@ public class DeliveryOrder {
     // 1. Порожній конструктор (обов'язковий для JPA)
     public DeliveryOrder() {}
 
-    // 2. Конструктор, який використовується у ваших контролерах (щоб прибрати помилку)
+    // 2. Конструктор
     public DeliveryOrder(Long id, LocalDateTime orderDate, String status, String deliveryAddress) {
         this.id = id;
         this.orderDate = orderDate;
