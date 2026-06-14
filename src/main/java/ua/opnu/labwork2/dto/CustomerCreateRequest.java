@@ -22,7 +22,7 @@ public class CustomerCreateRequest {
     @Pattern(regexp = "^\\+380\\d{9}$", message = "Формат телефону має бути +380XXXXXXXXX")
     private String phone;
 
-    // ПЕРЕНЕСИ АНОТАЦІЇ НА ГЕТТЕРИ:
+    // Геттери та сеттери
 
     @Schema(description = "Ім'я клієнта", example = "Станіслав", requiredMode = Schema.RequiredMode.REQUIRED)
     public String getFirstName() { return firstName; }
