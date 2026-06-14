@@ -30,7 +30,7 @@ public class DeliveryOrderService {
         if (order.getCustomer() != null && order.getCustomer().getId() != null) {
             Long customerId = order.getCustomer().getId();
 
-            // ПРЯМИЙ ЗАПИТ У БАЗУ: якщо клієнта з таким ID немає — викидаємо 404 помилку
+            // Якщо клієнта з таким ID немає — викидаємо 404 помилку
             boolean customerExists = customerRepository.existsById(customerId);
             if (!customerExists) {
                 throw new ResourceNotFoundException(
