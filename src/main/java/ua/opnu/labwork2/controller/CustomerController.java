@@ -14,7 +14,7 @@ import ua.opnu.labwork2.dto.CustomerCreateRequest;
 import ua.opnu.labwork2.dto.CustomerResponse;
 import ua.opnu.labwork2.dto.CustomerUpdateRequest;
 import ua.opnu.labwork2.dto.DeliveryOrderResponse;
-import ua.opnu.labwork2.dto.ApiErrorResponse; // ПРАВИЛЬНИЙ ІМПОРТ З ПАКЕТУ DTO
+import ua.opnu.labwork2.dto.ApiErrorResponse;
 import ua.opnu.labwork2.model.Customer;
 import ua.opnu.labwork2.service.CustomerService;
 
