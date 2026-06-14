@@ -9,7 +9,6 @@ import java.util.List;
 @Repository
 public interface DeliveryOrderRepository extends JpaRepository<DeliveryOrder, Long> {
 
-    // Додаємо цей рядок, щоб зникла червона помилка в сервісі:
     List<DeliveryOrder> findByCustomerId(Long customerId);
 
 }
